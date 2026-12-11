@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>ShopEase product details screen</title>
+<rect width="390" height="844" fill="#F7F7F5"/>
+<rect x="12" y="12" width="366" height="820" rx="30" fill="#FFFFFF"/>
+<text x="34" y="43" font-family="Arial,sans-serif" font-size="12" fill="#202020">9:41</text>
+<text x="314" y="43" font-family="Arial,sans-serif" font-size="12" fill="#202020">●  Wi-Fi  ▰</text>
+
+<text x="34" y="95" font-family="Arial" font-size="14" fill="#555">‹  Back</text><text x="356" y="95" text-anchor="end" font-family="Arial" font-size="19" fill="#E56F55">♡</text>
+<rect x="28" y="125" width="334" height="310" rx="18" fill="#F2F0EC"/>
+<path d="M116 210h158l-18 155H134z" fill="#BBA58F"/><path d="M157 210c0-55 76-55 76 0" fill="none" stroke="#8E7966" stroke-width="10" stroke-linecap="round"/><path d="M140 265h110" stroke="#D8C8B8" stroke-width="5"/>
+<text x="28" y="485" font-family="Arial" font-size="22" font-weight="700" fill="#242424">Everyday Canvas Tote</text>
+<text x="28" y="514" font-family="Arial" font-size="13" fill="#777">★★★★★  4.8  (126 reviews)</text>
+<text x="28" y="560" font-family="Arial" font-size="23" font-weight="700" fill="#E56F55">$24.00</text>
+<text x="28" y="605" font-family="Arial" font-size="14" font-weight="700" fill="#333">Product details</text>
+<text x="28" y="631" font-family="Arial" font-size="12" fill="#777">A lightweight everyday tote with a roomy</text><text x="28" y="650" font-family="Arial" font-size="12" fill="#777">interior and comfortable shoulder straps.</text>
+<text x="28" y="695" font-family="Arial" font-size="12" font-weight="700" fill="#333">COLOUR</text>
+<circle cx="47" cy="725" r="12" fill="#BBA58F" stroke="#242424" stroke-width="2"/><circle cx="82" cy="725" r="12" fill="#444"/><circle cx="117" cy="725" r="12" fill="#D8C8B8"/>
+<rect x="28" y="760" width="334" height="52" rx="14" fill="#E56F55"/><text x="195" y="792" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#FFF">ADD TO CART</text>
+
+</svg>

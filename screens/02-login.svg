@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>ShopEase login screen</title>
+<rect width="390" height="844" fill="#F7F7F5"/>
+<rect x="12" y="12" width="366" height="820" rx="30" fill="#FFFFFF"/>
+<text x="34" y="43" font-family="Arial,sans-serif" font-size="12" fill="#202020">9:41</text>
+<text x="314" y="43" font-family="Arial,sans-serif" font-size="12" fill="#202020">●  Wi-Fi  ▰</text>
+
+<text x="34" y="105" font-family="Arial" font-size="26" font-weight="700" fill="#242424">Welcome back</text>
+<text x="34" y="132" font-family="Arial" font-size="13" fill="#777">Sign in to continue shopping.</text>
+<text x="34" y="205" font-family="Arial" font-size="12" font-weight="700" fill="#333">EMAIL ADDRESS</text>
+<rect x="34" y="220" width="322" height="54" rx="12" fill="#FAFAF8" stroke="#E5E3DF"/>
+<text x="52" y="253" font-family="Arial" font-size="14" fill="#999">name@example.com</text>
+<text x="34" y="315" font-family="Arial" font-size="12" font-weight="700" fill="#333">PASSWORD</text>
+<rect x="34" y="330" width="322" height="54" rx="12" fill="#FAFAF8" stroke="#E5E3DF"/>
+<text x="52" y="363" font-family="Arial" font-size="14" fill="#999">Enter your password</text>
+<text x="356" y="363" text-anchor="end" font-family="Arial" font-size="12" fill="#E56F55">Show</text>
+<text x="356" y="415" text-anchor="end" font-family="Arial" font-size="12" fill="#E56F55">Forgot password?</text>
+<rect x="34" y="455" width="322" height="54" rx="14" fill="#E56F55"/>
+<text x="195" y="488" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#FFF">SIGN IN</text>
+<text x="195" y="555" text-anchor="middle" font-family="Arial" font-size="13" fill="#777">New to ShopEase? <tspan fill="#E56F55" font-weight="700">Create account</tspan></text>
+
+</svg>

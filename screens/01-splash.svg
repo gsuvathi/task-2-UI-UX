@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>ShopEase splash screen</title>
+<rect width="390" height="844" fill="#F7F7F5"/>
+<rect x="12" y="12" width="366" height="820" rx="30" fill="#FFFFFF"/>
+<text x="34" y="43" font-family="Arial,sans-serif" font-size="12" fill="#202020">9:41</text>
+<text x="314" y="43" font-family="Arial,sans-serif" font-size="12" fill="#202020">●  Wi-Fi  ▰</text>
+
+<text x="195" y="285" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#242424">shop<tspan fill="#E56F55">ease</tspan></text>
+<circle cx="195" cy="390" r="94" fill="#F7E8E2"/>
+<path d="M139 365h112l-10 91h-92z" fill="#E56F55"/>
+<path d="M163 365c0-45 64-45 64 0" fill="none" stroke="#242424" stroke-width="8" stroke-linecap="round"/>
+<path d="M165 397h60" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<text x="195" y="540" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#242424">Shopping made simple</text>
+<text x="195" y="570" text-anchor="middle" font-family="Arial" font-size="13" fill="#777">Find your everyday favourites.</text>
+<rect x="34" y="700" width="322" height="54" rx="15" fill="#E56F55"/>
+<text x="195" y="733" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#FFFFFF">GET STARTED</text>
+
+</svg>
